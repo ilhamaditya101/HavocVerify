@@ -1,0 +1,14 @@
+name: HavocVerify
+version: 1.0.0
+main: id.havoc.verify.HavocVerify
+api-version: '1.21'
+author: Havoc
+description: Discord account verification for Havoc Hardcore
+commands:
+  havocverify:
+    description: Havoc Verify administration
+    usage: /havocverify <reload|unlink|status>
+    permission: havocverify.admin
+permissions:
+  havocverify.admin:
+    default: op
