@@ -1,0 +1,28 @@
+# HTTP API. Keep bind-host private. If bot runs on the same machine, use 127.0.0.1.
+api:
+  bind-host: "127.0.0.1"
+  port: 8765
+  # Replace this with a long random secret. Must match API_SECRET in bot .env.
+  token: "CHANGE_THIS_TO_A_LONG_RANDOM_SECRET"
+
+verification:
+  code-length: 4
+  expiry-minutes: 15
+  # Shown on the Minecraft disconnect screen. Color codes use &.
+  disconnect-message: |
+    &8&m--------------------------------
+    &6&lHAVOC VERIFY
+    &7Akun Minecraft kamu belum terverifikasi.
+
+    &fKode verifikasi:
+    &e&l%code%
+
+    &7Masuk ke Discord Havoc dan kirim kode ini
+    &7di channel &b#verification&7.
+    &8Kode berlaku selama %minutes% menit.
+    &8&m--------------------------------
+messages:
+  prefix: "&6[Havoc Verify] "
+  verified: "&aAkun kamu sudah terverifikasi."
+  unlinked: "&eTautan akun berhasil dihapus."
+  no-player: "&cPemain tidak ditemukan."
