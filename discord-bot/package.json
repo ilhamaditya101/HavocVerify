@@ -1,0 +1,9 @@
+{
+  "name": "havoc-verify-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discord verification bot for Havoc Hardcore",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "dependencies": { "discord.js": "^14.19.3", "dotenv": "^16.4.7" }
+}
